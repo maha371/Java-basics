@@ -118,15 +118,22 @@ class Main {
 ```
 **Output:** `true`
 
----
+class Main {
+    public static void main(String[] args) {
+int num = 58329;
+        
+        int smallest = 9;
+     
+            while (num!=0){
+            int digit = num%10;
+                if(digit<smallest){
+            smallest = digit;
+                }
+                num = num/10;
+            
+            }
+            System.out.println(smallest);
 
-## Important Java concepts practised
 
-- `for` loop
-- `while` loop
-- `%` modulus operator
-- `/` integer division
-- Variables and operators
-- `if-else` conditions
-- Number reversal and digit extraction
-- Comparing original and reversed values
+    }
+}
