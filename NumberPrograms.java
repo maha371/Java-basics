@@ -1,0 +1,132 @@
+# Java Number Programs – Practice
+
+## 1. Sum of numbers from 1 to 5
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int sum = 0;
+
+        for (int i = 1; i <= 5; i++) {
+            sum += i;
+        }
+
+        System.out.println(sum);
+    }
+}
+```
+**Output:** `15`
+
+## 2. Factorial of a number
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int fact = 1;
+
+        for (int i = 1; i <= 5; i++) {
+            fact = fact * i;
+        }
+
+        System.out.println(fact);
+    }
+}
+```
+**Output:** `120`
+
+## 3. Reverse a number
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int num = 1234;
+        int reversed = 0;
+
+        while (num != 0) {
+            int digit = num % 10;
+            reversed = reversed * 10 + digit;
+            num = num / 10;
+        }
+
+        System.out.println(reversed);
+    }
+}
+```
+**Output:** `4321`
+
+## 4. Count the digits in a number
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int num = 1234;
+        int count = 0;
+
+        while (num > 0) {
+            num = num / 10;
+            count++;
+        }
+
+        System.out.println(count);
+    }
+}
+```
+**Output:** `4`
+
+## 5. Sum of digits
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int num = 1234;
+        int sum = 0;
+
+        while (num != 0) {
+            int digit = num % 10;
+            sum = sum + digit;
+            num = num / 10;
+        }
+
+        System.out.println(sum);
+    }
+}
+```
+**Output:** `10`
+
+## 6. Check whether a number is a palindrome
+
+```java
+class Main {
+    public static void main(String[] args) {
+        int num = 121;
+        int original = num;
+        int reversed = 0;
+
+        while (num != 0) {
+            int digit = num % 10;
+            reversed = reversed * 10 + digit;
+            num = num / 10;
+        }
+
+        if (reversed == original) {
+            System.out.println("true");
+        } else {
+            System.out.println("false");
+        }
+    }
+}
+```
+**Output:** `true`
+
+---
+
+## Important Java concepts practised
+
+- `for` loop
+- `while` loop
+- `%` modulus operator
+- `/` integer division
+- Variables and operators
+- `if-else` conditions
+- Number reversal and digit extraction
+- Comparing original and reversed values
