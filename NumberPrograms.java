@@ -117,7 +117,8 @@ class Main {
 }
 ```
 **Output:** `true`
-
+    
+## 7. Smallest of a number
 class Main {
     public static void main(String[] args) {
 int num = 58329;
@@ -138,6 +139,7 @@ int num = 58329;
     }
 }
 
+## 8. even and odd of a number
 class Main {
     public static void main(String[] args) {
         int num = 58329;
