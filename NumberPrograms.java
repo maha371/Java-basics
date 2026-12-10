@@ -174,3 +174,24 @@ class Main {
 
     }
 }
+## 10. number is prime or not
+class Main {
+    public static void main(String[] args) {
+       int num = 9;
+        boolean isPrime = true;
+           if (num <= 1) {
+    isPrime = false;
+}
+
+        for(int i=2; i<num;i++){
+             
+     if(num%i==0){
+            isPrime = false;
+         break;
+        }
+    }
+    
+                System.out.println(isPrime);
+
+    }
+}
