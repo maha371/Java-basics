@@ -160,3 +160,17 @@ class Main {
          System.out.println("odd" + oddCount);
     }
 }
+## 9. Product of a number
+    class Main {
+    public static void main(String[] args) {
+       int product = 1;
+        int num = 234;
+     while(num!=0){
+         int digit = num%10;
+         product = product * digit;
+             num = num/10;
+     }
+                System.out.println(product);
+
+    }
+}
